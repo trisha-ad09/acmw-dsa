@@ -1,4 +1,4 @@
-# Week XX notes
+# Week 01 notes
 
 ## What I learned this week
 -How to use push_back()
